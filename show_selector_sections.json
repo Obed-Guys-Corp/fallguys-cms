@@ -69,10 +69,6 @@
           "scheduled_tag": "event_scheduled_tag"
         },
         {
-          "gate": "schedule_items.show_snowday_stumble",
-          "scheduled_tag": "event_scheduled_tag"
-        },
-        {
           "gate": "schedule_items.fall_ball_cup"
         },
         {
@@ -134,6 +130,10 @@
         },
         {
           "gate": "schedule_items.roll_call"
+        },
+        {
+          "gate": "schedule_items.show_snowday_stumble",
+          "scheduled_tag": "event_scheduled_tag"
         },
         {
           "gate": "schedule_items.hex_a_thon_show"
