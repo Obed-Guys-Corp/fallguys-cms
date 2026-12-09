@@ -360,6 +360,82 @@
     "text": "Invite Players"
   },
   {
+    "id": "age_policy_verify_code_countdown",
+    "text": "New code in {0}s"
+  },
+  {
+    "id": "age_policy_verify_code_label",
+    "text": "and enter this code"
+  },
+  {
+    "id": "age_policy_verify_creating_attempt",
+    "text": "Attempt {0} / {1}..."
+  },
+  {
+    "id": "age_policy_verify_creating_body",
+    "text": "Trying to start Age Verification..."
+  },
+  {
+    "id": "age_policy_verify_disclaimer_text",
+    "text": "Players under 16 can use voice or text chat with permission from a verified parent or guardian. If you think the age on your account is incorrect, visit <u>epic.gm/dob</u> for more information.\\n\\nBy starting verification, you consent to Epic sharing your email address with Epic's Kids Web Services (KWS), who will process it in accordance with its Privacy Policy.\\nVisit <u>https://www.kidswebservices.com/privacy-policy</u>."
+  },
+  {
+    "id": "age_policy_verify_expired_body",
+    "text": "Verification couldn't complete. Please try again later!"
+  },
+  {
+    "id": "age_policy_verify_expired_reason",
+    "text": "Reason: {0}"
+  },
+  {
+    "id": "age_policy_verify_finishing_body",
+    "text": "Finishing Age Verification..."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr",
+    "text": "Voice chat features have been disabled, you need to verify your age.\\n\\n* Scan the QR code or press the {0} button. Complete the steps and return here once verified."
+  },
+  {
+    "id": "age_policy_verify_launch_body_with_qr_console",
+    "text": "Voice chat features have been disabled, you need to verify your age.\\n* Scan the QR code or visit:"
+  },
+  {
+    "id": "age_policy_verify_launch_body_without_qr",
+    "text": "Voice chat features have been disabled, you need to verify your age. Complete the steps and return here once verified."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr",
+    "text": "You need to verify your age to use this feature.\\n\\n* Scan the QR code or press the {0} button. Complete the steps and return here once verified."
+  },
+  {
+    "id": "age_policy_verify_popup_body_with_qr_console",
+    "text": "You need to verify your age to use this feature.\\n* Scan the QR code or visit:"
+  },
+  {
+    "id": "age_policy_verify_popup_body_without_qr",
+    "text": "You need to verify your age to use this feature. Complete the steps and return here once verified."
+  },
+  {
+    "id": "age_policy_verify_popup_button_verify",
+    "text": "Verify Age"
+  },
+  {
+    "id": "age_policy_verify_popup_header",
+    "text": "Verify Your Age"
+  },
+  {
+    "id": "age_policy_verify_session_error_body",
+    "text": "We couldn't start Age Verification. Please try again later.\\nReason: {0}"
+  },
+  {
+    "id": "age_policy_verify_start_over_button",
+    "text": "START OVER"
+  },
+  {
+    "id": "age_policy_verify_started_body",
+    "text": "Verification is in progress. Complete the steps and return here once verified.\\nDidn't work? You can start over!"
+  },
+  {
     "id": "age_warning_tile_screen",
     "text": "This game is for all users. You can use it regardless of age."
   },

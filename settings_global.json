@@ -41,9 +41,11 @@
   },
   {
     "id": "age_policy_enabled",
-    "value": false,
-    "platforms_whitelist": [],
-    "target_ids": []
+    "value": true,
+    "target_ids": [
+      "after_prime_global_launch"
+    ],
+    "platforms_whitelist": []
   },
   {
     "id": "age_rating_display_duration",

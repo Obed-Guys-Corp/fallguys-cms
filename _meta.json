@@ -117,7 +117,7 @@
     "total": 284
   },
   "costumes_evolving": {
-    "total": 7
+    "total": 8
   },
   "costumes_faceplates": {
     "total": 179
@@ -321,7 +321,7 @@
     "total": 1
   },
   "localised_strings": {
-    "total": 12945
+    "total": 12964
   },
   "loot_table_item_collections": {
     "total": 0
@@ -707,7 +707,7 @@
   "welcome_slides": {
     "total": 2
   },
-  "_content_version": "ef612d12b44ae37fb58c93e8b7da0d9fa5bf980c",
+  "_content_version": "f9496c6793405107bae5cb7dee39a1e9e5bb05b5",
   "_segments": [
     "high_res"
   ]
