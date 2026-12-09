@@ -8356,6 +8356,7 @@
     "config": {
       "type": "legacy"
     },
+    "discovery_queries": [],
     "stages": [
       {
         "round": "levels_round.round_biggestfan_squads",
@@ -8720,6 +8721,13 @@
         "can_only_be_on_these_stages": []
       },
       {
+        "round": "levels_round.round_tiptoefinale",
+        "can_only_be_on_these_stages": [
+          4
+        ],
+        "cannot_be_on_these_stages": []
+      },
+      {
         "round": "levels_round.round_lava_squads",
         "cannot_be_on_these_stages": [
           1,
@@ -8965,8 +8973,7 @@
         ],
         "cannot_be_on_these_stages": []
       }
-    ],
-    "discovery_queries": []
+    ]
   },
   {
     "id": "roundpool_collectable_test_batch1_model1",
@@ -15832,6 +15839,7 @@
     "config": {
       "type": "legacy"
     },
+    "discovery_queries": [],
     "stages": [
       {
         "round": "levels_round.round_slide_chute_dar_squads",
@@ -16069,6 +16077,13 @@
         "can_only_be_on_these_stages": []
       },
       {
+        "round": "levels_round.round_tiptoefinale_dar_squads",
+        "can_only_be_on_these_stages": [
+          4
+        ],
+        "cannot_be_on_these_stages": []
+      },
+      {
         "round": "levels_round.round_thin_ice_dar_squads",
         "cannot_be_on_these_stages": [
           4
@@ -16096,8 +16111,7 @@
         ],
         "can_only_be_on_these_stages": []
       }
-    ],
-    "discovery_queries": []
+    ]
   },
   {
     "id": "roundpool_event_only_survival",
@@ -19606,6 +19620,10 @@
   },
   {
     "id": "roundpool_only_ss2_squads_almond",
+    "config": {
+      "type": "legacy"
+    },
+    "discovery_queries": [],
     "stages": [
       {
         "round": "levels_round.round_satellitehoppers_almond",
@@ -19636,6 +19654,14 @@
         "can_only_be_on_these_stages": []
       },
       {
+        "round": "levels_round.round_tiptoefinale_almond",
+        "cannot_be_on_these_stages": [
+          1,
+          2
+        ],
+        "can_only_be_on_these_stages": []
+      },
+      {
         "round": "levels_round.round_hexsnake_almond",
         "cannot_be_on_these_stages": [
           1,
@@ -19657,11 +19683,7 @@
         ],
         "can_only_be_on_these_stages": []
       }
-    ],
-    "config": {
-      "type": "legacy"
-    },
-    "discovery_queries": []
+    ]
   },
   {
     "id": "roundpool_penguin_solos_event_peanut_ss2",

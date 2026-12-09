@@ -252,7 +252,7 @@
     "total": 1
   },
   "iaps": {
-    "total": 248
+    "total": 249
   },
   "level_tag_weightings": {
     "total": 86
@@ -642,10 +642,10 @@
     "total": 12
   },
   "sym_store_bundle_slots": {
-    "total": 856
+    "total": 857
   },
   "sym_store_bundles": {
-    "total": 1971
+    "total": 1972
   },
   "sym_store_sections": {
     "total": 272
@@ -707,7 +707,7 @@
   "welcome_slides": {
     "total": 2
   },
-  "_content_version": "f9496c6793405107bae5cb7dee39a1e9e5bb05b5",
+  "_content_version": "f461dfa1e2533b29a804515805376f1417e1feb3",
   "_segments": [
     "high_res"
   ]

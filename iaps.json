@@ -608,6 +608,29 @@
     }
   },
   {
+    "id": "egs_winter_gift_26",
+    "type": "consumable",
+    "steam": {
+      "description": null,
+      "price_tier": "usd_0_steam_tiers_free"
+    },
+    "egs": {
+      "product_id": "49249058e0ea4fd69ea01f9964fd6473",
+      "audience_item_id": "04b2d46ca3a14e8c8ddbd9575ba387fa"
+    },
+    "android": {},
+    "ios": {},
+    "windows": {},
+    "steam_dlc": {},
+    "psn": {},
+    "amazon": {},
+    "onestore": {},
+    "switch": {},
+    "xbox": {
+      "consumption_method": null
+    }
+  },
+  {
     "id": "legacypack_jp_psn",
     "type": "consumable",
     "android": {},
