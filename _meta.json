@@ -321,7 +321,7 @@
     "total": 1
   },
   "localised_strings": {
-    "total": 12964
+    "total": 12966
   },
   "loot_table_item_collections": {
     "total": 0
@@ -351,7 +351,7 @@
     "total": 12
   },
   "newsfeed": {
-    "total": 333
+    "total": 334
   },
   "nicknames": {
     "total": 2
@@ -707,7 +707,7 @@
   "welcome_slides": {
     "total": 2
   },
-  "_content_version": "3d03a2e6f916068dd2fe879f52924ea5744ab400",
+  "_content_version": "b98a88c5b868cca86f124b052901d62618652332",
   "_segments": [
     "high_res"
   ]

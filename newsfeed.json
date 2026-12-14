@@ -1,5 +1,26 @@
 [
   {
+    "id": "downtime_151226",
+    "starts_at": "2026-12-14T12:00:00",
+    "ends_at": "2026-12-15T11:00:00",
+    "priority": 100,
+    "pages": [
+      {
+        "title": "localised_strings.downtime_151226_title",
+        "message": "localised_strings.downtime_151226_body",
+        "deeplink_data": {
+          "deeplink_type": null
+        },
+        "starts_at_description": [],
+        "ends_at_description": [],
+        "image": "newsfeed_ui_generic_technical"
+      }
+    ],
+    "target_ids": [
+      "after_prime_global_launch"
+    ]
+  },
+  {
     "id": "evg_april_fools_event",
     "starts_at": "2026-04-01T12:00:00",
     "ends_at": "2026-05-01T11:59:59",
